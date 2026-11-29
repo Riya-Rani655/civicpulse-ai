@@ -1,0 +1,7 @@
+[
+  { "district": "Ranchi", "state": "Jharkhand", "aliases": ["Ranchi"] },
+  { "district": "Gumla", "state": "Jharkhand", "aliases": ["Gumla"] },
+  { "district": "Dumka", "state": "Jharkhand", "aliases": ["Dumka"] },
+  { "district": "Pakur", "state": "Jharkhand", "aliases": ["Pakur", "Pakud"] },
+  { "district": "Godda", "state": "Jharkhand", "aliases": ["Godda"] }
+]

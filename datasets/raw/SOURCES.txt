@@ -1,0 +1,21 @@
+SOURCES LOG
+- Census of India 2011, Table A-1 (Number of villages, towns, households, population and area). Columns used: households (col 10), population persons (col 11), rows: State 20, DISTRICT, Total. Accessed 12-11-2026.
+
+- Jal Jeevan Mission dashboard (ejalshakti.gov.in/jjmreport), Tap water supply in households, Jharkhand district-wise table. Column used: "Households with tap water supply (%)". Dashboard data as on: 16 Nov 2026. Accessed: 16 Nov 2026.
+NOTE: JJM percentage is based on rural households only (JJM's own household base). Census column in districts.csv counts all households in 2011. Do not compare or mix these two household counts.
+
+PMGSY: district-wise unconnected habitations NOT collected. omms.nic.in did not resolve (DNS error); pmgsy.dord.gov.in/dbweb Habitation Coverage report returned an empty table / blank district list on 17 Nov 2026. Column left blank. Planned as future work.
+
+District boundaries: GitHub repository udit-001/india-maps-data, file geojson/states/jharkhand.geojson (properties include year "2011_c"). Licence/provenance not explicitly stated in repository. Used for map visualisation only. Accessed: 23 Nov 2026.
+
+Title: Jal Jeevan Mission Booklet - A Mission for Fulfilling Aspirations, Transforming Villages
+Issuing Ministry: Department of Drinking Water & Sanitation, Ministry of Jal Shakti
+URL: https://jaljeevanmission.gov.in/sites/default/files/manual_document/JJM_booklet_en.pdf
+Accessed: 2026-11-25
+Saved As: knowledge-base/JJM_booklet_en.pdf
+
+Title: Drinking Water Quality Monitoring & Surveillance Framework
+Issuing Ministry: Department of Drinking Water & Sanitation, Ministry of Jal Shakti
+URL: https://jaljeevanmission.gov.in/sites/default/files/manual_document/WQMS-Framework.pdf
+Accessed: 2026-11-25
+Saved As: knowledge-base/WQMS-Framework.pdf

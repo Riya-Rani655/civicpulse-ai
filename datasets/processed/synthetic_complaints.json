@@ -1,0 +1,2102 @@
+[
+  {
+    "text": "गुड़खेल गाँव में कल तक पानी नहीं आया, रोज़ की जरूरत पूरी नहीं हो रही।",
+    "district": "Ranchi",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "हमारे ट्यूबवेल में रोज़ लीकेज होता है, पानी का दबाव बहुत कम है।",
+    "district": "Ranchi",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "बिलासपुर में पानी के पाइप टूट गए, अब लोग कुएँ पर निर्भर हैं।",
+    "district": "Ranchi",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "पानी की टंकी खाली रहती है, किसान बहुत परेशान हैं।",
+    "district": "Ranchi",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "सरकार ने कहा था कि नई पाइपलाइन लगाई जाएगी, पर अभी तक कुछ नहीं हुआ।",
+    "district": "Ranchi",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "Kusumgaon mein paani ka pressure bilkul zero hai, bachche bhi nahin nahl pa rahe.",
+    "district": "Ranchi",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Hamare gaon ki water tanker aaj bhi late aayi, roz ka paani ka supply bahut hi inconsistent hai.",
+    "district": "Ranchi",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Pichle hafte se pipe leak ho raha hai, aur koi repair team nahi aayi.",
+    "district": "Ranchi",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Village mein water purification plant install karne ki baat chal rahi thi, lekin ab tak koi progress nahi dikha.",
+    "district": "Ranchi",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Khet ke liye irrigation water aata hi nahi, har din kadi dhoop se fasal sukh rahi hai.",
+    "district": "Ranchi",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "The water tank in Dhanpur village stays empty for days, leaving families without drinking water.",
+    "district": "Ranchi",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "Our water pump broke last week and no one has fixed it yet.",
+    "district": "Ranchi",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "The supply schedule is vague; sometimes we get water in the morning, sometimes not at all.",
+    "district": "Ranchi",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "There is a constant leak in the main pipe near the school, wasting a lot of water.",
+    "district": "Ranchi",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "We were promised a new borewell, but nothing has been done for months.",
+    "district": "Ranchi",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "गुड़गुड़िया गांव की मुख्य सड़क में गड्ढे बहुत बड़े हैं, रात को गाड़ी चलाना मुश्किल है।",
+    "district": "Ranchi",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "बुड़ाखोड़ी में बारिश के बाद रास्ता पूरी तरह बिखर गया है।",
+    "district": "Ranchi",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "हमारी ग्राम सड़क पर धूल उठती है, स्वास्थ्य पर असर पड़ रहा है।",
+    "district": "Ranchi",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "रात के समय लाइट नहीं है, सड़क में दुर्घटना का डर रहता है।",
+    "district": "Ranchi",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "पानी का निकास नहीं होने से सड़क पर जल जमी रहती है।",
+    "district": "Ranchi",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "Kumarbari gaon ki rasta bahut kharaab hai, potholes har 10 meter par milte hain.",
+    "district": "Ranchi",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Mela road par barish ke baad nadi jaise ho gaya, gaadi nahi chalti.",
+    "district": "Ranchi",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Village ke beech ki road par koi sign board nahi hai, driver confuse ho jata hai.",
+    "district": "Ranchi",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Raat ko street lights nahi hain, aur road ka surface bhi uneven hai.",
+    "district": "Ranchi",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Khet ke paas ki sadak par baar baar repair ka kaam ho raha hai, lekin kabhi complete nahi hota.",
+    "district": "Ranchi",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "The main road in Banswara village is riddled with potholes, making it unsafe for commuters.",
+    "district": "Ranchi",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "After the monsoon, the highway near Dhanpur becomes waterlogged and vehicles get stuck.",
+    "district": "Ranchi",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "There is no proper drainage on the lane leading to the school in Chotanpura, causing erosion.",
+    "district": "Ranchi",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "The lack of street lighting on the road to the market makes night travel hazardous.",
+    "district": "Ranchi",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "Frequent construction on the village road near the river disrupts traffic and delays farmers.",
+    "district": "Ranchi",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "पंचायती अस्पताल में दवाइयाँ कभी‑कभी खत्म हो जाती हैं, मरीजों को खरीदना पड़ता है।",
+    "district": "Ranchi",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "गाँव बडवानी में रात की शिफ्ट में नर्स नहीं आती, इमरजेंसी की समस्या बनी रहती है।",
+    "district": "Ranchi",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "भाई साहब, यहाँ की स्वास्थ्य केंद्र की साफ‑सफाई बहुत खराब है।",
+    "district": "Ranchi",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "हमारी बस्ती में मरीज़ को ट्यूबलेट नहीं मिलता, डॉक्टर कहता है कि सप्लाई में दिक्कत है।",
+    "district": "Ranchi",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "डॉक्टर की अनुपस्थिति के कारण कई बार हमें दूर के शहर जाना पड़ता है।",
+    "district": "Ranchi",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "Hamare gaon Dhanpur me health center ki timing bahut limited hai, subah 9 baje se pehle koi doctor nahi aata.",
+    "district": "Ranchi",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Village ke clinic me vaccine shortage hai, logon ko line lagani padti hai aur kabhi milti hi nahi.",
+    "district": "Ranchi",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Mujhe roz ke check-up ke liye 2 km door ki hospital jana padta hai, kaafi mushkil hai.",
+    "district": "Ranchi",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Health camp sirf mahine me ek baar hota hai, aur usme bhi basic facilities missing hain.",
+    "district": "Ranchi",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Nurse bhaiya hamesha late aate hain, emergency patients ko wait karna padta hai.",
+    "district": "Ranchi",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "The primary health centre in Karamdih village lacks basic medicines, we have to buy them elsewhere.",
+    "district": "Ranchi",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "There is no ambulance service in our area, and the nearest one is 30 km away.",
+    "district": "Ranchi",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "The doctor at the local clinic often leaves early, leaving patients without care.",
+    "district": "Ranchi",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "Our village school does not have a health officer, so children’s health issues are ignored.",
+    "district": "Ranchi",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "The health centre's building is leaking during rains, making the waiting area uncomfortable.",
+    "district": "Ranchi",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "हमारे गांव के स्कूल में पर्याप्त किताबें नहीं हैं।",
+    "district": "Ranchi",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "सरकारी स्कूल में शिक्षकों की कमी है, कक्षा में केवल दो छात्र ही पढ़ते हैं।",
+    "district": "Ranchi",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "बच्चों को बस नहीं मिलती, इसलिए वे स्कूल देर से पहुंचते हैं।",
+    "district": "Ranchi",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "पढ़ाई के लिए कोई कंप्यूटर लैब नहीं, ऑनलाइन सामग्री नहीं मिलती।",
+    "district": "Ranchi",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "स्कूल का भवन पुराना है, बारिश में भीग जाता है।",
+    "district": "Ranchi",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "Hamare gaon ke school mein teacher bahut kam hain, bacche padne ke liye rukte hain.",
+    "district": "Ranchi",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Board exam ke liye proper coaching nahi milti, isliye results low aate hain.",
+    "district": "Ranchi",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "School ki building mein roof leak ho raha hai, monsoon mein bahut problem hoti hai.",
+    "district": "Ranchi",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Koi library nahi hai, baccho ko padhai ke liye books khud hi market se kharidni padti hain.",
+    "district": "Ranchi",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Transport facility missing hai, bachche doori se walk karte hue school jaate hain.",
+    "district": "Ranchi",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "The primary school in Bhuiyan village lacks basic furniture.",
+    "district": "Ranchi",
+    "intendedCategory": "Education",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "There are no qualified teachers in the secondary school of Jitapur, causing poor learning outcomes.",
+    "district": "Ranchi",
+    "intendedCategory": "Education",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "Students travel over 5 km on foot because the bus service was discontinued.",
+    "district": "Ranchi",
+    "intendedCategory": "Education",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "The school does not have any science lab, so practical lessons are impossible.",
+    "district": "Ranchi",
+    "intendedCategory": "Education",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "Rainwater leaks through the roof during monsoon, making the classroom unusable.",
+    "district": "Ranchi",
+    "intendedCategory": "Education",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "गुड़ाकुंड में पानी नहीं पहुँच रहा है।",
+    "district": "Gumla",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "पानी की समस्या बहुत बड़ी है, जल्दी समाधान चाहिए।",
+    "district": "Gumla",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "हमारे गाँव बड़ोदा में पाइपलाइन लीक हो गई है, रोज़ सुबह 5 बजे तक कोई पानी नहीं मिलता।",
+    "district": "Gumla",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "पानी की टंकी खाली रहती है, किसान परेशान हैं।",
+    "district": "Gumla",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "गुड़ाकुंड में सरकारी टैंकर देर से आता है, और अक्सर पानी की क्वालिटी ख़राब रहती है।",
+    "district": "Gumla",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "Barkaon gaon mein paani ka pressure bahut low hai.",
+    "district": "Gumla",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Paani ki supply bar bar ruk jati hai, kuch bhi fix nahi ho raha.",
+    "district": "Gumla",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Khamaria village mein pipeline crack ho gayi hai, roz subah 6 baje tak paani nahi milta, kisan paani ke liye borewell chalate hain.",
+    "district": "Gumla",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Hamara gaon ka water tank har hafte khali ho jata hai, logon ko bahut pareshani hoti hai.",
+    "district": "Gumla",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Paani ki tanki mein barish ke paani ka contamination ho raha hai, isse health issues ho rahe hain, turant action chahiye.",
+    "district": "Gumla",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "No water in our village today.",
+    "district": "Gumla",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "The water supply is unreliable and needs improvement.",
+    "district": "Gumla",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "In the village of Dhurti, the main pipe burst last week and residents have been receiving only a few liters of water per day, affecting daily chores and irrigation.",
+    "district": "Gumla",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "Our community water tank is empty most mornings, forcing us to walk long distances to fetch water.",
+    "district": "Gumla",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "The government water tanker arrives late and the water quality is poor, causing health concerns for families in the village of Palkot.",
+    "district": "Gumla",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "गुमला के बरगुंडी गांव की सड़कों पर बहुत गड्ढे हैं, सुबह‑शाम गाड़ी चलाना मुश्किल हो गया।",
+    "district": "Gumla",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "हमारी गाँव की सड़क में काई लग गई है, बारिश में फिसलन से दुर्घटना का खतरा है।",
+    "district": "Gumla",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "सड़क पर धूल बहुत है, साँस में तकलीफ होती है।",
+    "district": "Gumla",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "पिछले महीने की बारिश में सड़क पूरी तरह से धँस गई, अब गाँव तक पहुँच नहीं पाते।",
+    "district": "Gumla",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "सड़क निर्माण का काम आधा ही रुका है, अभी भी कच्ची ही है।",
+    "district": "Gumla",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "Bero village ki road bahut hi kharab hai, potholes itne bade ki bike ka tyre phat jaata hai.",
+    "district": "Gumla",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Gaon ke raste par baar baar mitti ki dhool udti rehti hai, health ko nuksan hota hai.",
+    "district": "Gumla",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Hamari road pe raat ko light nahi hai, aane jaane mein dar lagta hai.",
+    "district": "Gumla",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Kisaan ke liye tractor chalana mushkil ho gaya hai, road uneven aur ditch se bhara hua hai.",
+    "district": "Gumla",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Road repair ka kaam start hua tha, par abhi tak koi progress nahi dikha.",
+    "district": "Gumla",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "The main road to our village of Dumri is full of potholes and makes travel unsafe.",
+    "district": "Gumla",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "During monsoon the road becomes a mud pit, we cannot take our children to school.",
+    "district": "Gumla",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "There is no proper drainage on the road, water collects and damages vehicles.",
+    "district": "Gumla",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "The road surface is cracked and dusty, it harms our lungs.",
+    "district": "Gumla",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "We have been waiting for a new road for years, but construction never starts.",
+    "district": "Gumla",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "गुमला जिले के बिसरगुड़ा गाँव में स्वास्थ्य केंद्र के डॉक्टर नहीं आते।",
+    "district": "Gumla",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "बढ़िया दवा नहीं मिलती, मरीज को दूर तक जाना पड़ता है।",
+    "district": "Gumla",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "रात के समय एम्बुलेंस नहीं आती, आपातकाल में समस्या होती है।",
+    "district": "Gumla",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "सरकार ने बताया था कि नई अस्पताल बनेगी, पर अब तक कुछ नहीं हुआ।",
+    "district": "Gumla",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "बच्चों का टीकाकरण कार्यक्रम देर से शुरू हुआ, कई बच्चे बीमार पड़े।",
+    "district": "Gumla",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "Barkhera gaon mein health camp sirf hafte mein ek baar aata hai, bahut mushkil hai.",
+    "district": "Gumla",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Doctor ki timings fixed hai, lekin patient aane pe bhi koi nahi hota.",
+    "district": "Gumla",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Ambulance service ka number dial karne par busy tone milta hai, koi help nahi milti.",
+    "district": "Gumla",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Village health worker ko training nahi di gayi, wo sahi advice nahi de pati.",
+    "district": "Gumla",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Hospital mein medicines out of stock, logon ko private pharmacy se kharidna padta hai.",
+    "district": "Gumla",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "The clinic in Jhumri village lacks basic equipment, making diagnosis impossible.",
+    "district": "Gumla",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "We wait for hours at the primary health centre, but the staff is very few.",
+    "district": "Gumla",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "There is no reliable ambulance service in our area; emergencies are ignored.",
+    "district": "Gumla",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "The new health sub-center promised by the district never opened, leaving us without care.",
+    "district": "Gumla",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "Mothers in our village cannot get prenatal check-ups because the nearest hospital is too far.",
+    "district": "Gumla",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "गुमला के छोटे गांव लाकड़ी में स्कूल के बुनियादी सुविधाएँ नहीं हैं, बच्चे पढ़ नहीं पा रहे हैं।",
+    "district": "Gumla",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "हिंदी माध्यम की किताबें पुरानी हैं और नई किताबें नहीं मिल रही हैं।",
+    "district": "Gumla",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "सरकारी स्कूल में शिक्षक कम हैं, क्लास 5 में सिर्फ दो टीचर हैं।",
+    "district": "Gumla",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "हमारे गांव में इंटर्नेट नहीं है, ऑनलाइन लेसन नहीं हो पाते।",
+    "district": "Gumla",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "स्कूल में जल की सुविधा नहीं है, बच्चों को पानी लाना पड़ता है।",
+    "district": "Gumla",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "Madhupur gaon mein school ki building kharab hai, chhatri tuti hui hai.",
+    "district": "Gumla",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Hamare school mein teachers punctual nahi hain, roz der se aate hain.",
+    "district": "Gumla",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Koi proper library nahi hai, padhai ke liye books mushkil se milti hain.",
+    "district": "Gumla",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Online classes ke liye mobile data bahut mehenga hai, bachche nahi join kar pa rahe hain.",
+    "district": "Gumla",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "School bus ka route bahut lamba hai, bachche subah se shaam tak walk karte hain.",
+    "district": "Gumla",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "The primary school in Bhanga village lacks proper desks and chairs for students.",
+    "district": "Gumla",
+    "intendedCategory": "Education",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "There are no qualified teachers for science subjects in our village school.",
+    "district": "Gumla",
+    "intendedCategory": "Education",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "Students have to travel 10 km daily because the nearest high school is far away.",
+    "district": "Gumla",
+    "intendedCategory": "Education",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "We receive no textbooks for the new syllabus, making exams difficult.",
+    "district": "Gumla",
+    "intendedCategory": "Education",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "The school building is leaking during rains, and classes are often canceled.",
+    "district": "Gumla",
+    "intendedCategory": "Education",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "गाँव बोराबाँध में पानी की टंकी अक्सर खाली रह जाती है, कई दिन तक कोई पानी नहीं आता।",
+    "district": "Dumka",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "बोर्डी गांव में कल से पानी की सप्लाई नहीं आई, लोग बहुत परेशान हैं।",
+    "district": "Dumka",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "भुजिया पंक्तियों में पानी के पाइप टूटे हैं, हमें रोज़ाना 2 लीटर से कम पानी मिलता है।",
+    "district": "Dumka",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "कुहड़िया में सुबह‑शाम के दो घंटे ही पानी आता है, बाकी समय सूखा रहता है।",
+    "district": "Dumka",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "रंगपुरा गांव में जल स्तर गिरता जा रहा है, नई कुआँ बनाने की तुरंत जरूरत है।",
+    "district": "Dumka",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "Mauka gaon mein paani ka pressure bahut kam hai, dhoop mein bhi tap khul hi nahi raha.",
+    "district": "Dumka",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Kumarpur village mein pipeline leak ho gaya hai, paani ka flow ruk gaya hai, logon ko bahut pareshani ho rahi hai.",
+    "district": "Dumka",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Barkatpur mein paani sirf subah 6 baje se 8 baje tak aata hai, baad mein koi supply nahi hoti.",
+    "district": "Dumka",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Gopalpur ki tanki har roz khali ho jati hai, gaon wale borewell khodna chahte hain lekin sarkar madad nahi karti.",
+    "district": "Dumka",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Jharkhand ke Dumka ke ek chhote gaon me paani ki supply irregular hai, kabhi kabhi do din tak koi paani nahi milta.",
+    "district": "Dumka",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "In the village of Pahadpur, the water pipe burst last week and residents have been receiving only a trickle.",
+    "district": "Dumka",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "Our water supply stops after 5 pm every day, leaving families without water for dinner.",
+    "district": "Dumka",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "The community well in Bansila is drying up, we need a new borehole urgently.",
+    "district": "Dumka",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "There is no water at all in the hamlet of Chitora for the past three days.",
+    "district": "Dumka",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "Water tankers arrive late and rarely fill the tanks fully, causing a shortage each morning.",
+    "district": "Dumka",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "डुमका के बड़गाँव में सड़क पर गड्ढे बहुत गड़बड़ हैं।",
+    "district": "Dumka",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "हमारी गाँव की मुख्य सड़क पर बारिश के बाद बहुत कीचड़ बन जाता है, गाड़ी चलाना मुश्किल है।",
+    "district": "Dumka",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "रास्ते की मरम्मत नहीं हो रही, कई साल से पक्की नहीं हुई।",
+    "district": "Dumka",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "सड़क पर कंक्रीट के टुकड़े बिखरे हुए हैं, दुर्घटना की आशंका है।",
+    "district": "Dumka",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "गली में बिच्छू के डंक से बचने के लिए सड़क साफ़ नहीं रखी गई।",
+    "district": "Dumka",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "Barkatha gaon ki road pe poore din potholes bharpoor hai.",
+    "district": "Dumka",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Jab barish aati hai to road ka surface slippy ho jata hai, gaadi chalana risky hai.",
+    "district": "Dumka",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Road ka widening ka kaam ruk gaya, logon ko roz traffic jam hota hai.",
+    "district": "Dumka",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Kuch jagah pe road ke side pe kachra dump ho raha hai, smell bahut badh gayi.",
+    "district": "Dumka",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Village ke beech ki road pe ek purana bridge gir gaya, ab log footpath se jate hain.",
+    "district": "Dumka",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "The main road in Kharna village is riddled with potholes that damage vehicle tires.",
+    "district": "Dumka",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "After heavy rains, the unpaved sections become muddy and impassable.",
+    "district": "Dumka",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "There has been no repair work on the connecting road for over three years.",
+    "district": "Dumka",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "Loose stones on the highway cause constant vibrations and safety concerns.",
+    "district": "Dumka",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "A broken drainage culvert has caused water to pool on the road, leading to accidents.",
+    "district": "Dumka",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "डुमका के बड़गाँव में दवाई की कमी है, मरीजों को दूर जाना पड़ता है।",
+    "district": "Dumka",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "हमारे गांव में नाइट्रीस डॉक्टर नहीं आते, केवल एक ही नर्स काम करती है।",
+    "district": "Dumka",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "सरकारी अस्पताल की बिल्डिंग पुरानी है, बिस्तर टूटे हुए हैं।",
+    "district": "Dumka",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "संकट के समय एम्बुलेंस नहीं आती, लोग पैदल ही ले जाते हैं।",
+    "district": "Dumka",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "हमें प्राथमिक स्वास्थ्य केंद्र में कोई दवा नहीं मिलती, सब ख़ाली है।",
+    "district": "Dumka",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "Khadki gaon mein doctor sirf Monday ko aate hain, rest of the week hum patient reh jaate hain.",
+    "district": "Dumka",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Hamare health post ki building kharab hai, electricity bhi bar-bar cut hoti rehti hai.",
+    "district": "Dumka",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Ambulance ka number to milta hi nahi, emergency mein hum log raat ko raat chalke hospital le jate hain.",
+    "district": "Dumka",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Village Sunderpur ka PHC me medicine stock bahut kam hota hai, kabhi kabhi zero ho jata hai.",
+    "district": "Dumka",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Mere gaon mein maternity ward ka koi proper facility nahi, pregnant women ko door ke private clinic jana padta hai.",
+    "district": "Dumka",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "In the remote village of Barka, the nearest clinic lacks basic antibiotics, forcing families to travel miles.",
+    "district": "Dumka",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "The health center in Jhumri has no functioning blood pressure machine; patients cannot get routine check-ups.",
+    "district": "Dumka",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "There is no ambulance service in Koderma block; emergencies are handled by villagers using carts.",
+    "district": "Dumka",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "Our PHC in Silambari runs out of essential vaccines every month, leaving children unprotected.",
+    "district": "Dumka",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "The only doctor in Parsa village works only mornings; afternoons patients wait without care.",
+    "district": "Dumka",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "हमारे गाँव के स्कूल में पुस्तकें नहीं हैं, बच्चों को पढ़ाई में दिक्कत हो रही है।",
+    "district": "Dumka",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "डुमका के कई गांवों में शिक्षकों की कमी है, कक्षाएं आधी ही चलती हैं।",
+    "district": "Dumka",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "छात्रों को बस नहीं मिलती, स्कूल तक पहुँचना मुश्किल है।",
+    "district": "Dumka",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "सुनसान इलाके में इंटरनेट नहीं, ऑनलाइन कक्षा नहीं हो पाती।",
+    "district": "Dumka",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "परीक्षा में धोखा देना आसान है क्योंकि निगरानी नहीं है।",
+    "district": "Dumka",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "Hamare gaon ke school me proper chairs nahi hain, bachche baith ke padh nahi paate.",
+    "district": "Dumka",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Teacher log har hafte ek din hi aate hain, baaki din class band rehti hai.",
+    "district": "Dumka",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "School ke liye koi water supply nahi, bachche paani peete hue padhai nahi kar paate.",
+    "district": "Dumka",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Online classes ke liye mobile network bahut weak hai, connection cut hota rehta hai.",
+    "district": "Dumka",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Koi vocational training program nahi hai, yuva log kaam dhundne me struggle kar rahe hain.",
+    "district": "Dumka",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "The primary school in Bhadra village lacks basic furniture, making learning uncomfortable for the children.",
+    "district": "Dumka",
+    "intendedCategory": "Education",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "There are no qualified teachers in the remote hamlet of Jangalpur, so classes are often cancelled.",
+    "district": "Dumka",
+    "intendedCategory": "Education",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "Students have to walk over 5 km to reach the nearest high school, which is exhausting and unsafe.",
+    "district": "Dumka",
+    "intendedCategory": "Education",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "The school library has almost no books, and the few that exist are outdated.",
+    "district": "Dumka",
+    "intendedCategory": "Education",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "During the monsoon, the school building leaks, and classes are held under a tarp, disrupting education.",
+    "district": "Dumka",
+    "intendedCategory": "Education",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "हमारे गांव कुटियाघर में पानी का टैंकर कभी नहीं भरता, रोज़ ही सूखा रहता है।",
+    "district": "Pakur",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "पाकुर के छोटे गांव में नल से पानी टपकता ही नहीं, बच्चे भी नहीं पी सकते।",
+    "district": "Pakur",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "जल सप्लाई बहुत कम है, दो दिन में एक बार ही पानी मिलता है।",
+    "district": "Pakur",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "पानी की गुणवत्ता ख़राब है, अक्सर कड़वा और बदबूदार आता है।",
+    "district": "Pakur",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "सरकार ने कहा था कि नया पाइपलाइन आएगा, पर अभी तक कुछ नहीं हुआ।",
+    "district": "Pakur",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "Hamare village Bhandar mein paani ka pressure bilkul zero hai, bilkul bhi flow nahi hota.",
+    "district": "Pakur",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Paani ka supply schedule hi change hota rehta hai, kabhi subah milta hai to kabhi raat ko.",
+    "district": "Pakur",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Jab hum tanki khali karte hain to paani ka color green ho jata hai, lagta hai contamination hai.",
+    "district": "Pakur",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Village ke chauraha pe jo pump laga hai, woh roz kharab ho jata hai aur repair karne ka koi solution nahi.",
+    "district": "Pakur",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Kisan logon ko irrigation ke liye paani milna chahiye, par abhi tak koi proper channel nahi bana.",
+    "district": "Pakur",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "The water pipe in our village of Dhanpur bursts every week, leaving us without water for days.",
+    "district": "Pakur",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "We receive water only twice a month and the amount is far below what our families need.",
+    "district": "Pakur",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "The water that arrives smells of sewage and makes us sick.",
+    "district": "Pakur",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "There is no proper storage tank in the village; the water evaporates quickly under the sun.",
+    "district": "Pakur",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "The promised new borewell for the village of Banga has not been dug yet, and we are still waiting.",
+    "district": "Pakur",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "सरकारी सड़क अभी भी खड़ी गड्ढों से भरी है, गाँव के लोगों को रोज़ का झंझट।",
+    "district": "Pakur",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "बजारी टोल पर बार‑बार रुकना पड़ता है, रास्ता बहुत खुरदुरा है।",
+    "district": "Pakur",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "पाकूर के बड़ाखेड़ा गांव में नई पक्की सड़क नहीं बनी, बारिश में पूरी तरह बंद हो जाती है।",
+    "district": "Pakur",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "सड़क के किनारे पे झाड़े नहीं हटाए गए, वाहनों को लगातार टक्कर लगती है।",
+    "district": "Pakur",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "हमारी ग्राम पथरीली है, स्कूल के बच्चों को हर सुबह बहुत कठिनाई होती है।",
+    "district": "Pakur",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "Barkatha gaon ki sadak bahut bikhri hui hai, gaadi chalate waqt har mod pe shock lagta hai.",
+    "district": "Pakur",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Kusumdih ki raat ki lighting missing hai, andhera mein chalna risky hai.",
+    "district": "Pakur",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Madhopur ki road par potholes itne bade hain ki bike ka tyre baar baar puncture hota hai.",
+    "district": "Pakur",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Gaon ke log kehte hain ki road construction ka kaam half completed hai, abhi tak finishing missing hai.",
+    "district": "Pakur",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Jharia se Patrapur tak ki sadak pe waterlogging hota hai, monsoon me gaadi bilkul nahi chalti.",
+    "district": "Pakur",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "The road to our village is full of potholes and makes the bus ride very uncomfortable.",
+    "district": "Pakur",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "During rains the main road becomes a mud track and we cannot reach the market.",
+    "district": "Pakur",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "There is no proper drainage on the highway, so water collects and damages vehicles.",
+    "district": "Pakur",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "Our school children have to walk on a cracked road every day, it's unsafe.",
+    "district": "Pakur",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "The newly built road cracked within weeks, and now it's unusable for trucks.",
+    "district": "Pakur",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "गाँव बटकी में कोई नजदीकी स्वास्थ्य केंद्र नहीं है, बस 15 किलोमीटर दूर अस्पताल जाना पड़ता है।",
+    "district": "Pakur",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "हमारे क्लिनिक में डॉक्टर कभी नहीं आते, केवल एक नर्स ही काम करती है।",
+    "district": "Pakur",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "दवाईयाँ अक्सर ख़त्म हो जाती हैं, फिर भी कोई रिफिल नहीं मिलता।",
+    "district": "Pakur",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "भारी रोगियों को टर्न-ऑफ़ नहीं किया जाता, हमें दो घंटे इंतजार करना पड़ता है।",
+    "district": "Pakur",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "सड़क की खराबी के कारण एम्बुलेंस नहीं पहुँच पाती, आपातकाल में समस्या होती है।",
+    "district": "Pakur",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "Village Karanpura ka primary health centre sirf 2 ghante hi khula rehta hai, raat ko emergency ka koi solution nahi.",
+    "district": "Pakur",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Doctor sir ko aate hue dekhte hi patients ko jaldi se jaldi discharge kar dete hain, proper check-up nahi hota.",
+    "district": "Pakur",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Medicines ka stock bar bar out of stock hota hai, aur pharmacy ke liye koi alternative supply chain nahi hai.",
+    "district": "Pakur",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Ambulance service ka number kabhi connect nahi hota, call karte hi busy tone milta hai.",
+    "district": "Pakur",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Health camp sirf ek hafte me ek baar aata hai, aur uske baad koi follow‑up nahi hota.",
+    "district": "Pakur",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "In the village of Dhanpura the nearest clinic is three kilometers away and has no doctor on duty most days.",
+    "district": "Pakur",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "The mobile health unit visits our area irregularly, leaving many pregnant women without prenatal care.",
+    "district": "Pakur",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "There is no proper cold storage for vaccines, so the immunization program is often delayed.",
+    "district": "Pakur",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "Our community health worker is overburdened and cannot visit all households for basic health checks.",
+    "district": "Pakur",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "The only government hospital nearby lacks basic lab facilities, forcing patients to travel to the district town.",
+    "district": "Pakur",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "हमारे गाँव बड़ैगाँव के स्कूल में किताबें नहीं हैं, बच्चों को पढ़ाई में परेशानी होती है।",
+    "district": "Pakur",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "पाकुर के छोटे गांव में शिक्षक अक्सर देर से आते हैं, पढ़ाई का समय बर्बाद हो जाता है।",
+    "district": "Pakur",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "बाजारिया गाँव में कक्षा के बेंच टूटे हुए हैं, बच्चों को बैठना मुश्किल है।",
+    "district": "Pakur",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "स्कूल की लाइब्रेरी में कोई भी नई किताब नहीं मिलती, पढ़ने में रूचि घटती है।",
+    "district": "Pakur",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "सरकारी स्कूल में बिजली नहीं आती, पढ़ाई रुक जाती है।",
+    "district": "Pakur",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "Mere gaon, Kalyanpur mein teacher sirf hafte mein ek din aate hain, bachche padh nahi paate.",
+    "district": "Pakur",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "School ki building purani hai, roof se paani girta hai monsoon mein, bahut mushkil hoti hai.",
+    "district": "Pakur",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Kitaabein bahut purani hain, pages tear ho rahe hain, nayi kitaabein mangte hain.",
+    "district": "Pakur",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Computer lab mein koi computer nahi chal raha, sabhi hardware kharab hain.",
+    "district": "Pakur",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Attendance register missing hai, bacche ka record theek se maintain nahi ho raha.",
+    "district": "Pakur",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "In the village of Dhanpur the primary school has no drinking water facility for students.",
+    "district": "Pakur",
+    "intendedCategory": "Education",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "The teachers in our area are not trained and often skip lessons, leaving children behind.",
+    "district": "Pakur",
+    "intendedCategory": "Education",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "There is no proper playground in the school of Jamtara village, children cannot play or exercise.",
+    "district": "Pakur",
+    "intendedCategory": "Education",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "The school bus service is unreliable; it frequently breaks down and kids arrive late.",
+    "district": "Pakur",
+    "intendedCategory": "Education",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "Our school lacks basic laboratory equipment for science classes, making practical learning impossible.",
+    "district": "Pakur",
+    "intendedCategory": "Education",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "गोड्डा के पारा गांव में पानी की पाइपलाइन टूट गई है, रोज़ सुबह ही खाली टंकी मिलती है।",
+    "district": "Godda",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "हमारे गाँव में जल सप्लाई बहुत ही कम है, कभी‑कभी दो दिन तक पानी नहीं आता।",
+    "district": "Godda",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "पानी का दबाव बहुत घट गया है, नल से थोड़ा भी पानी नहीं निकलता।",
+    "district": "Godda",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "बाजार तक पानी नहीं पहुँच रहा, लोग कुएँ पर भरोसा कर रहे हैं।",
+    "district": "Godda",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "भारी बारिश के बाद भी पानी नहीं आया, क्या समस्या है?",
+    "district": "Godda",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "Barkatha gaon me paani ka pressure bilkul zero ho gaya hai, sab log pareshan hain.",
+    "district": "Godda",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Hamare gaon me har roz subah paani ki tanki khali milti hai, koi solution batao.",
+    "district": "Godda",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Water supply sirf 2 ghante ka hota hai, baaki din poora din sukhha rehta hai.",
+    "district": "Godda",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Paani ka pipe phat gaya aur ab sirf leak hi ho raha hai, fix karne ki koi planning nahi.",
+    "district": "Godda",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Kisike bolne par bhi paani aata hi nahi, hum sab thak chuke hain.",
+    "district": "Godda",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "In the village of Karanpura, the water tank is empty every morning and the tap never fills.",
+    "district": "Godda",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "Our water supply lasts only two hours a day; after that we have to fetch water from the well.",
+    "district": "Godda",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "The new pipeline installed last month is leaking heavily, causing a loss of water and low pressure.",
+    "district": "Godda",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "Even after heavy rains, the main water line remains dry; the residents are left without any supply.",
+    "district": "Godda",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "There is no clear schedule for water distribution in our hamlet, and people are left guessing when it will arrive.",
+    "district": "Godda",
+    "intendedCategory": "Water Supply",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "गोडा के गाँव बड़का में सड़की बहुत ख़राब है, पानी का गड्ढा हर मौसम में भर जाता है।",
+    "district": "Godda",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "हमारी बाड़ी तक पहुँचने वाला रस्ता कंकड़-खरपतवार से भरपूर है, ट्रक नहीं चल पाते।",
+    "district": "Godda",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "सड़क पर धूसर पेंट फेड गया है, रात में नहीं दिखता।",
+    "district": "Godda",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "गांव के बाहर की पक्की सड़क पर दरारें इतनी बड़ी हैं कि गाड़ी हिलती है।",
+    "district": "Godda",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "रास्ता बहुत धुंधला है, कभी‑कभी कारें अटक जाती हैं।",
+    "district": "Godda",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "Mere gaon ka rasta bahut kharab hai, potholes roz barhte ja rahe hain.",
+    "district": "Godda",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Jab barish aati hai to sadak se paani ka pool bana leta hai, gaadi nahi chalti.",
+    "district": "Godda",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Road lighting bilkul missing hai, raat ko andhera hi andhera.",
+    "district": "Godda",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Kuch log kahte hain ki naya road banane ka plan hai, par koi kaam nahi ho raha.",
+    "district": "Godda",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Main roz school jaane ke liye kachche raste se guzarta hoon, pair me chubhan hoti hai.",
+    "district": "Godda",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "The main road to our village is full of deep potholes and becomes unusable during monsoon.",
+    "district": "Godda",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "There is no proper drainage; water pools on the highway and damages vehicles.",
+    "district": "Godda",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "Street lights are broken, making the road unsafe after sunset.",
+    "district": "Godda",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "We have been promised a new tarmac road for years, but construction never starts.",
+    "district": "Godda",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "The road surface is uneven, causing frequent tire wear and vehicle vibrations.",
+    "district": "Godda",
+    "intendedCategory": "Roads",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "गोड्डा के बड़गांव में स्वास्थ्य केंद्र पर दवाइयाँ कभी नहीं मिलती।",
+    "district": "Godda",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "हमारे गांव में डॉक्टर हर रविवार नहीं आते, मरीज परेशान हैं।",
+    "district": "Godda",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "अस्पताल में रूटीन जांच के लिए लंबी कतार लगती है, समय बर्बाद होता है।",
+    "district": "Godda",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "गांव की नर्सों को पर्याप्त ट्रेनिंग नहीं मिली, कई बार दवाइयों की डोज़ गलत दी जाती है।",
+    "district": "Godda",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "सड़कें खराब होने के कारण एम्बुलेंस पहुँच नहीं पाती, जीवन जोखिम में है।",
+    "district": "Godda",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "Kusumgaon ke PHC me sirf 2 nurses hi kaam karti hain, patient ka load bahut zyada hai.",
+    "district": "Godda",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Mere gaon me ambulance ka contact number kaam nahi karta, emergency mein bahut problem hoti hai.",
+    "district": "Godda",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Health camp sirf ek hafte ke liye aata hai, aur phir koi follow-up nahi hota.",
+    "district": "Godda",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Doctor ne malaria ki test nahi ki, bas dawa likh diya, ab tak koi sudhar nahi hua.",
+    "district": "Godda",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Village clinic ki building purani hai, lekin koi renovation ka plan nahi hai.",
+    "district": "Godda",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "The only health sub‑center in Patna village lacks basic medicines and often runs out.",
+    "district": "Godda",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "Patients travel 30 km to the district hospital because the local clinic has no blood pressure cuffs.",
+    "district": "Godda",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "During the rainy season, the road to our village becomes impassable, delaying emergency transport.",
+    "district": "Godda",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "The midwife in our area has not received any recent training, leading to unsafe deliveries.",
+    "district": "Godda",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "There is no regular immunization schedule; children miss vaccines because the health worker visits irregularly.",
+    "district": "Godda",
+    "intendedCategory": "Healthcare",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "हमारे गाँव के स्कूल में किताबें नहीं आती, पढ़ाई मुश्किल हो रही है।",
+    "district": "Godda",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "सरकारी स्कूल की इमारत टूटी-फूटी है, बच्चों को बाहर पढ़ना पड़ता है।",
+    "district": "Godda",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "शिक्षकों की संख्या बहुत कम है, कई क्लास में एक ही टीचर है।",
+    "district": "Godda",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "बच्चों को स्कूल तक पहुँचने के लिए बस नहीं मिलती, पथरले रास्ते बहुत खतरनाक हैं।",
+    "district": "Godda",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "स्कूल में बुनियादी सुविधाएं जैसे पानी और बिजली नहीं है, पढ़ाई पर असर पड़ रहा है।",
+    "district": "Godda",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hi",
+    "isSynthetic": true
+  },
+  {
+    "text": "Mere gaon ke school me teacher ki kami hai, bachche padhai me peeche reh gaye hain.",
+    "district": "Godda",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "School ki building purani hai, summer me bahar padhana padta hai, bahut mushkil.",
+    "district": "Godda",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Kisi bhi subject ke liye proper books nahi milti, sab photocopy se padhna padta hai.",
+    "district": "Godda",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Roads to school bahut kharab hai, barish me bachche school tak nahi pahunch paate.",
+    "district": "Godda",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "Government school me computer lab nahi hai, humare bacche digital skills nahi seekh pa rahe.",
+    "district": "Godda",
+    "intendedCategory": "Education",
+    "intendedLanguage": "hinglish",
+    "isSynthetic": true
+  },
+  {
+    "text": "The school in Bhandra village does not have enough teachers, children are left unattended.",
+    "district": "Godda",
+    "intendedCategory": "Education",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "There is no drinking water in the primary school of Mahua, students suffer thirst during class.",
+    "district": "Godda",
+    "intendedCategory": "Education",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "Our school’s roof leaks during monsoon, making it hard to concentrate on lessons.",
+    "district": "Godda",
+    "intendedCategory": "Education",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "The nearest bus stop is 5 km away, so many kids walk long distances to attend school.",
+    "district": "Godda",
+    "intendedCategory": "Education",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  },
+  {
+    "text": "Lack of basic library books forces students to study from outdated notes.",
+    "district": "Godda",
+    "intendedCategory": "Education",
+    "intendedLanguage": "en",
+    "isSynthetic": true
+  }
+]
